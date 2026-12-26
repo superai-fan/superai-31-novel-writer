@@ -1,0 +1,31 @@
+{
+  "id": "superai-31",
+  "slug": "novel-writer",
+  "name_en": "SuperAI NovelCraft Studio",
+  "name_zh": "SuperAI 故事大纲坊",
+  "version": "1.0.0",
+  "category": "docs-rendering",
+  "execution_mode": "hybrid",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md",
+    "dsh"
+  ],
+  "license": "Apache-2.0",
+  "intent_tags": [
+    "writing",
+    "novel",
+    "outline",
+    "script",
+    "storytelling",
+    "故事大纲",
+    "剧本写作",
+    "小说"
+  ],
+  "summary_en": "Distraction-free AI story outline and episodic script editor with world-building notes and slash-command drafting.",
+  "summary_zh": "支持斜杠命令续写、分幕大纲与短剧分镜脚本编排的沉浸式故事创作工作台。",
+  "homepage": "https://superai.fan/plugins/novel-writer",
+  "repository": "https://github.com/superai-fan/superai-31-novel-writer",
+  "zero_trust_verified": true
+}
